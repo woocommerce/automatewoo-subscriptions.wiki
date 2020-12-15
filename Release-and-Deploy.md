@@ -22,7 +22,7 @@ You should use GitFlow to create a release branch. When the branch is ready for 
 ## Step-by-step guide
 
 1. Start release branch with GitFlow <a id="release-or-hotfix"></a>
-    - If your local repo isn't already using flow, `$ git flow init` with everything default and no tag format
+    - If your local repo isn't already using flow, `$ git flow init` with everything as default except the production release branch (should be set to `trunk`), and no tag format
     - If no branch exists, `$ git flow [hotfix/release] start`
     - Merge corresponding `fix/` or `feature/` branches, or cherry-pick commits onto the branch
 1. Update `changelog.txt`
