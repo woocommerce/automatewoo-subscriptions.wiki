@@ -33,9 +33,6 @@ You should use GitFlow to create a release branch. When the branch is ready for 
 1. Update the version constant and comment header values in `automatewoo-subscriptions.php` 
     - *`* Version:`*  in header docblock
     - The `$version` variable in the `AutomateWoo_Subscriptions` class
-1. Check unit tests are passing (Travis)
-    - Wait for them to finish if there are any new ones queued in GitHub.
-    - We have had to do empty commits in the past if the last push to the release PR didn't activate Travis 
 1. Finish the release (using `release` or `hotfix` where appropriate).
     - `$ git flow release finish -n x.x.x`
       - This will merge the branch into `trunk` and `develop` _without tagging_
